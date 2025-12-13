@@ -129,7 +129,7 @@ class ScientificCalculator:
 
             ("ln", 3, 0), ("log", 3, 1), ("sqrt", 3, 2),
             ("^", 3, 3), ("EXP", 3, 4), ("ANS", 3, 5),
-            ("%", 5, 5), ("AC", 7, 5),
+            ("ANS+", 5, 5), ("AC", 7, 5),
         ]
 
         for txt, r, c in sci_buttons:
